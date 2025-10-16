@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(35, 57, 91);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 50px 100px;
+}
+h1{
+    color: rgb(111, 132, 210);
+
+}
+div h2{
+    margin: 10px;
+    color: rgb(98, 132, 253);
+
+}
+div p{
+    margin: 10px;
+    color: rgb(121, 157, 182);
+    font-size: 18px;
+}
+label{
+    margin: 10px;
+    color: rgb(160, 212, 249);
+    font-size: 18px;
+}
+a{
+    color: rgb(95, 122, 219);
+}
+input{
+    background-color: rgb(135, 161, 255);
+    margin: -10px 120px;
+}
+.comment{
+    margin: 30px 15px;
+    border: 3px solid rgb(19, 144, 232);
+}
+.name{
+    color: rgb(1, 149, 254);
+}
+.ban{
+    color: rgb(0, 162, 255);
+}
